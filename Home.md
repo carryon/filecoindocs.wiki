@@ -1,7 +1,8 @@
 ## Set remote worker:
 * lotus daemon
 * lotus-storage-miner init --actor=xxxx --owner=xxxx --sector-size=xxx
-* set multiaddr in ~/.lotusstorage/config.toml
+* set multiaddr in ~/.lotusstorage/config.toml （set listen address and port）
+`hello`
 * lotus-storage-miner run
 * make lotus-seal-worker
 * ssh user@remote 'mkdir .lotusstorage'
