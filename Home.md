@@ -4,7 +4,7 @@ lotus daemon
 lotus-storage-miner init --actor=xxxx --owner=xxxx --sector-size=xxx
 ```
 
-set multiaddr in ~/.lotusstorage/config.toml （set listen address and port）
+set multiaddr in ~/.lotusstorage/config.toml, example as below（set listen address and port）:
 ```sh
 # Default config:
 [API]
