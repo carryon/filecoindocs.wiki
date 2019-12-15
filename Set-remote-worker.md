@@ -1,4 +1,3 @@
-## Set remote worker:
 ```sh
 lotus daemon
 lotus-storage-miner init --actor=xxxx --owner=xxxx --sector-size=xxx
