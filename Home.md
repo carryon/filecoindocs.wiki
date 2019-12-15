@@ -2,8 +2,22 @@
 * `lotus daemon`
 * `lotus-storage-miner init --actor=xxxx --owner=xxxx --sector-size=xxx`
 * set multiaddr in ~/.lotusstorage/config.toml （set listen address and port）
-- exsaple:
-~```
+```sh
+# Default config:
+[API]
+  ListenAddress = "/ip4/0.0.0.0/tcp/55555/http"
+  Timeout = "30s"
+#
+[Libp2p]
+  ListenAddresses = ["/ip4/0.0.0.0/tcp/0", "/ip6/::/tcp/0"]
+#
+#[SectorBuilder]
+#  Path = ""
+#  WorkerCount = 5
+#  DisableLocalPreCommit = false
+#  DisableLocalCommit = false
+#
+
 ```
 * `lotus-storage-miner run`
 * `make lotus-seal-worker`
