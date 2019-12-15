@@ -1,4 +1,4 @@
-* Set remote worker:
+## Set remote worker:
 * lotus daemon
 * lotus-storage-miner init --actor=xxxx --owner=xxxx --sector-size=xxx
 * set multiaddr in ~/.lotusstorage/config.toml
